@@ -122,6 +122,10 @@ export const lambdaLayerCatalog = {
       runtimeType: "PYTHON",
       tracerLayerNames: { x86_64: "Datadog-Python314", arm64: "Datadog-Python314-ARM" },
     },
+    "python3.15": {
+      runtimeType: "PYTHON",
+      tracerLayerNames: { x86_64: "Datadog-Python315", arm64: "Datadog-Python315-ARM" },
+    },
     "ruby3.2": {
       runtimeType: "RUBY",
       tracerLayerNames: { x86_64: "Datadog-Ruby3-2", arm64: "Datadog-Ruby3-2-ARM" },
